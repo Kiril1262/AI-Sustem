@@ -1,0 +1,10 @@
+before,qwen3:4b-instruct-2507-fp16,1,2.476,53.352,300,5.9
+before,qwen3:4b-instruct-2507-fp16,2,2.441,53.385,300,5.89
+before,qwen3:4b-instruct-2507-fp16,3,2.464,416.619,300,0.72
+before,qwen3:4b-instruct-2507-fp16,4,2.56,57.739,300,5.44
+before,qwen3:4b-instruct-2507-fp16,5,2.283,55.65,300,5.62
+after,qwen3:4b-instruct-2507-q4_K_M,1,2.083,6.65,300,65.69
+after,qwen3:4b-instruct-2507-q4_K_M,2,2.067,6.647,300,65.51
+after,qwen3:4b-instruct-2507-q4_K_M,3,2.09,6.654,300,65.73
+after,qwen3:4b-instruct-2507-q4_K_M,4,2.061,6.629,300,65.68
+after,qwen3:4b-instruct-2507-q4_K_M,5,2.089,6.709,300,64.94
