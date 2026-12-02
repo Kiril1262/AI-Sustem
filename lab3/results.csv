@@ -1,0 +1,14 @@
+section,name,settings,val_loss,val_nats_per_char,best_iter,accuracy,f1,params_m,time_s
+3,minigpt_v1,"vocab=8000, context_len=64, n_layers=4, n_heads=4, max_iters=6000",5.0785,1.5703,5999.0,,,2.856,245.4
+3,minigpt_v2,"vocab=16000, context_len=64, n_layers=4, n_heads=4, max_iters=6000",5.5735,1.5224,5999.0,,,4.912,312.0
+3,minigpt_v3,"vocab=8000, context_len=64, n_layers=8, n_heads=4, max_iters=6000",4.9021,1.5158,5999.0,,,3.648,442.7
+3,minigpt_v4,"vocab=8000, context_len=128, n_layers=4, n_heads=4, max_iters=6000",4.9924,1.5437,5999.0,,,2.864,404.5
+5,cardiffnlp/twitter-xlm-roberta-base-sentiment,threshold=0.5,,,,1.0,1.0,278.0,0.203
+5,lxyuan/distilbert-base-multilingual-cased-sentiments-student,threshold=0.5,,,,0.7,0.667,135.3,0.041
+5,nlptown/bert-base-multilingual-uncased-sentiment,threshold=0.5,,,,0.85,0.842,167.4,0.102
+5,cardiffnlp/twitter-xlm-roberta-base-sentiment,threshold=0.3,,,,1.0,1.0,278.0,
+5,cardiffnlp/twitter-xlm-roberta-base-sentiment,threshold=0.4,,,,1.0,1.0,278.0,
+5,cardiffnlp/twitter-xlm-roberta-base-sentiment,threshold=0.6,,,,1.0,1.0,278.0,
+5,cardiffnlp/twitter-xlm-roberta-base-sentiment,threshold=0.7,,,,1.0,1.0,278.0,
+5,cardiffnlp/twitter-xlm-roberta-base-sentiment,preprocess=lowercase,,,,1.0,1.0,278.0,0.155
+5,cardiffnlp/twitter-xlm-roberta-base-sentiment,preprocess=без розділових знаків,,,,1.0,1.0,278.0,0.101
