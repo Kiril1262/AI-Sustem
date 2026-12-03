@@ -1,0 +1,5 @@
+timestamp,file,chars,mode,seconds,in_tokens,out_tokens,cost_usd,status,flagged_terms,before_min,review_min
+2026-12-03T11:03:37,lecture.txt,2231,ai,235.9,931,1153,0.0,ok,0,25.0,15.0
+2026-12-03T11:19:45,linux.txt,2041,ai,116.0,852,1013,0.0,ok,0,30.0,10.0
+2026-12-03T11:28:08,nodejs.txt,2233,ai,21.8,912,1192,0.0,ok,0,40.0,22.0
+2026-12-03T11:31:58,marketing.txt,2139,offline,21.8,0,0,0.0,api_fallback,0,5.0,5.0
